@@ -1,0 +1,11 @@
+First, choose a language:
+
+首先，选择一个语言：
+
+まず、言語を選択してください：
+
+简体中文 / Simplified Chinese: [[简体中文|GitHub]], [[Fandom| https://turtlecodemao.fandom.com/zh/wiki/%E6%B5%B7%E9%BE%9F%E7%BC%96%E8%BE%91%E5%99%A8_Wiki]]
+
+繁體中文 / Traditional Chinese: [[繁體中文|GitHub]], [[Fandom| https://turtlecodemao.fandom.com/zh/wiki/%E6%B5%B7%E9%BE%9F%E7%BC%96%E8%BE%91%E5%99%A8_Wiki]]
+
+English: [[English|GitHub]], [[Fandom| https://turtlecodemao.fandom.com/wiki/]]
